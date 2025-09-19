@@ -1,6 +1,6 @@
 # Sales & Marketing Performance Analysis
 
-![alt text](/gif.gif)
+![alt text](/resources/gif.gif)
 ## Introduction
 
 This comprehensive analysis examines three years of sales and marketing performance data (2022-2024) to identify trends, opportunities, and strategic recommendations for business growth. As a sales and marketing analyst, I've conducted a detailed examination of revenue patterns, channel effectiveness, geographic performance, and campaign optimization across multiple time periods.
@@ -29,7 +29,7 @@ The analysis reveals significant performance fluctuations, particularly a concer
 - **Campaign Performance Metrics**: Interactive filtering and drill-down capabilities for ROI analysis
 
 ## The Analysis
-![alt text](/2022.png)
+![alt text](/resources/2022.png)
 **Key Insights 2022**:
 - Strong foundation with healthy profit margins above 20%
 - Online channel already dominant, indicating early digital transformation success
@@ -48,7 +48,7 @@ The analysis reveals significant performance fluctuations, particularly a concer
 - Balanced seasonal approach across quarters
 
 ### 2023: Growth Year Analysis
-![alt text](/2023.png)
+![alt text](/resources/2023.png)
 **Performance Growth**: $630K revenue (+4.8%) | $493K costs (+5.2%) | $136K profit (+3.1%, 21.6% margin)
 **Channel Evolution**: 67.3% Online ($424K) | 32.7% In-Store ($206K)
 **Conversion Challenge**: 17% (flat, -1.25% decline signal)
@@ -79,7 +79,7 @@ The analysis reveals significant performance fluctuations, particularly a concer
 
 ### 2024: Crisis Year Analysis
 
-![alt text](/2024.png)
+![alt text](/resources/2024.png)
 
 **Performance Collapse**: $410K revenue (-34.9%) | $324K costs (-34.3%) | $86K profit (-37.2%, 21.0% margin)
 **Channel Resilience**: 68.5% Online ($281K) | 31.5% In-Store ($129K)  
@@ -183,4 +183,4 @@ The analysis reveals a business at a critical inflection point. While 2022-2023 
 - Geographic market share expansion in Canada and Germany
 
 The data indicates that with focused execution on the recommended strategies, this business can not only recover 2024 losses but achieve sustainable growth beyond previous peak performance. The strong channel fundamentals and proven campaign effectiveness provide a clear roadmap for strategic optimization and market expansion.
-![alt text](/gif.gif)
+![alt text](/resources/gif.gif)
